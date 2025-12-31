@@ -3,7 +3,7 @@ title = "On Burnout and Responsibility"
 description = "Ramblings on how beliefs about responsibility can lead to burnout and how to avoid it."
 date = "2025-11-23T09:40:18-05:00"
 dateFormat = "2006-01-02"
-tags = ["Burnout"]
+tags = ["Burnout", "Psychology"]
 Toc = false
 +++
 
