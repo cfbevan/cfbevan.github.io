@@ -1,10 +1,15 @@
 [tools]
-hugo-extended = "0.152.2"
-vale = "3.13.0"
+hugo-extended = "0.157.0"
+prettier = "latest"
+vale = "latest"
 
 [tasks.setup]
 description = "Set up the development environment"
 run = ["mise install", "git config --local core.hooksPath ./githooks"]
+
+[tasks.format]
+description = "Format code and content using Prettier"
+run = 'find content -type f -name "*.md" -exec prettier --write {} \;'
 
 [tasks.lint]
 description = "Run all linters"

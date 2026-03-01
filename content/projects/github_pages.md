@@ -37,6 +37,7 @@ After having `Hugo` installed you can create a new site using the command `hugo 
 Move in to this directory and setup `git`.
 
 <!-- vale Vale.Repetition = NO -->
+
 {{< code language="shell" title="Git Setup" open="true" >}}
 cd my_site
 git init
@@ -45,6 +46,7 @@ git add .
 git commit -m "initial commit"
 git push -u origin main
 {{< /code >}}
+
 <!-- vale Vale.Repetition = YES -->
 
 Be sure that your new code shows up on GitHub.
