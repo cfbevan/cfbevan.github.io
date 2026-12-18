@@ -27,5 +27,4 @@ GitLab, and Jenkins for CI/CD development.
 
 ## Find Me
 
-- 📫 [e-mail](mailto:pxl3cf@pm.me)
 - 🐘 {{< mastodon_link >}}
